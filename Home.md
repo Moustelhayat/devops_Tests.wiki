@@ -1,6 +1,8 @@
 Welcome to the devops_Tests wiki!
 
 
+***
+
  1. Challenge #1
 ***
 
@@ -20,7 +22,11 @@ A solution with ECS to perform orchestration and containerized application is al
 
 
 
+***
+
 2. Challenge #2
+
+***
 
 
 **** Answer 1: Using Curl locally
@@ -55,7 +61,11 @@ WHERE
 
 
 
+***
+
 3. Challenge #3
+
+***
 
 
 
