@@ -11,7 +11,7 @@ A 3 tier environment is a common setup. Use a tool of your choosing/familiarity 
 As regarding the 
 3 tier environment setup, i would be implementing a similar approach to the following: 
 
-[ansible automation](https://github.com/tensult/ansible-automation/tree/master)  
+[Link to ansible AWS automation](https://github.com/Moustelhayat/devops_Tests/tree/master)  
 
 I choose Ansible for the ease it give me on managing playbooks and automate deployments.
 
