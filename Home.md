@@ -35,11 +35,11 @@ there are many ways to retrieve data from an aws instance, the easiest and most 
 
 - locally  through  the following URI executing a CURL command over could give us details about the instance:  
 
-curl -H Metadata:true "http://ip-address/metadata/instance?api-version=2020-02-04"
+`curl -H Metadata:true "http://ip-address/metadata/instance?api-version=2020-02-04"`
 
 _**** Answer 2 Using Elasticbeanstalk_
 
-aws elasticbeanstalk describe-configuration-settings --environment-name my-env --application-name my-app
+`aws elasticbeanstalk describe-configuration-settings --environment-name my-env --application-name my-app`
 
 _**** Answer 3 Using a standard SQL on a DB_
 
@@ -47,16 +47,16 @@ _**** Answer 3 Using a standard SQL on a DB_
 
  Example:
 
-SELECT
-    resourceId,
-    resourceType,
-    configuration.instanceType,
-    configuration.placement.tenancy,
-    configuration.imageId,
-    availabilityZone
-WHERE
-    resourceType = 'AWS::EC2::Instance'
-    AND configuration.imageId = 'ami-12345'  
+`SELECT`
+    `resourceId,`
+    `resourceType,`
+    `configuration.instanceType,`
+    `configuration.placement.tenancy,`
+    `configuration.imageId,`
+    `availabilityZone`
+`WHERE`
+    `resourceType = 'AWS::EC2::Instance'`
+    `AND configuration.imageId = 'ami-12345'  `
 
 
 
@@ -73,9 +73,9 @@ _**** Answer_
 
 With Nested object it's highly recommended to use LODASH 
 
-var object = {"a1": { "b1": { "c1": "d1" }}};
-console.log("Result at 'a1.b1.c1': ",_.get(object, 'a1.b1.c1'));
-console.log("Result at 'a1.b1.nonexistent key': ",_.get(object, 'a1.b1.nonexistent', "default result"));
-var object2 = {"x1":{"y1":{"z1":"a1"}}};
-console.log("Result at 'x1.y1.z1': ",_.get(object2, 'x1.y1.z1'));
+`var object = {"a1": { "b1": { "c1": "d1" }}};`
+`console.log("Result at 'a1.b1.c1': ",_.get(object, 'a1.b1.c1'));`
+`console.log("Result at 'a1.b1.nonexistent key': ",_.get(object, 'a1.b1.nonexistent', "default result"));`
+`var object2 = {"x1":{"y1":{"z1":"a1"}}};`
+`console.log("Result at 'x1.y1.z1': ",_.get(object2, 'x1.y1.z1'));`
 
