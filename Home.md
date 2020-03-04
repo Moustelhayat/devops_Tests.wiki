@@ -8,7 +8,7 @@ Welcome to the devops_Tests wiki!
 
 
 
-**** Answer 1
+_**** Answer 1_
 
 As regarding the 3 tier environment setup, i would be implementing a similar approach to the following: 
 
@@ -16,7 +16,7 @@ As regarding the 3 tier environment setup, i would be implementing a similar app
 
 I choose Ansible for the ease it give me on managing playbooks and automate deployments.
 
-**** Answer 2
+_**** Answer 2_
 
 A solution with ECS to perform orchestration and containerized application is also highly recommended.
 
@@ -29,7 +29,7 @@ A solution with ECS to perform orchestration and containerized application is al
 ***
 
 
-**** Answer 1: Using Curl locally
+_**** Answer 1: Using Curl locally_
 
 there are many ways to retrieve data from an aws instance, the easiest and most common:
 
@@ -37,11 +37,11 @@ there are many ways to retrieve data from an aws instance, the easiest and most 
 
 curl -H Metadata:true "http://ip-address/metadata/instance?api-version=2020-02-04"
 
-**** Answer 2 Using Elasticbeanstalk
+_**** Answer 2 Using Elasticbeanstalk_
 
 aws elasticbeanstalk describe-configuration-settings --environment-name my-env --application-name my-app
 
-**** Answer 3 Using a standard SQL on a DB
+_**** Answer 3 Using a standard SQL on a DB_
 
 - the solution i might prefer to implement is using  standard SQL on AWS CLI
 
@@ -69,7 +69,7 @@ WHERE
 
 
 
-**** Answer 
+_**** Answer_ 
 
 With Nested object it's highly recommended to use LODASH 
 
