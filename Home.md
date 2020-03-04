@@ -1,8 +1,6 @@
 Welcome to the devops_Tests wiki!
 
 
-thank you for the time taken.  i  went through the test, please see below my answers highlighted in blue.
-
 
  1. Challenge #1
 
@@ -12,7 +10,7 @@ A 3 tier environment is a common setup. Use a tool of your choosing/familiarity 
 
 As regarding the 3 tier environment setup, i would be implementing a similar approach to the following: 
 
-https://github.com/tensult/ansible-automation/tree/master  
+[Link](https://github.com/tensult/ansible-automation/tree/master)  
 
 I choose Ansible for the ease it give me on managing playbooks and automate deployments.
 
