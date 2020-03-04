@@ -2,7 +2,6 @@ Welcome to the devops_Tests wiki!
 
 
 ***
-
  1. Challenge #1
 ***
 
@@ -23,9 +22,7 @@ A solution with ECS to perform orchestration and containerized application is al
 
 
 ***
-
 2. Challenge #2
-
 ***
 
 
@@ -62,9 +59,7 @@ _**** Answer 3 Using a standard SQL on a DB_
 
 
 ***
-
 3. Challenge #3
-
 ***
 
 
